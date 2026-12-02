@@ -348,9 +348,8 @@ window.SITE = {
         title: "Stainless & sanitary · RELCO",
         items: [
           { type: "video", src: "assets/welding/relco-weld.mp4", caption: "Tube weld, close up" },
-          { type: "image", src: "assets/welding/relco-03.jpg", caption: "Stainless circumferential weld" },
-          { type: "image", src: "assets/welding/relco-04.jpg", caption: "Nozzle weld" },
           { type: "image", src: "assets/welding/relco-05.jpg", caption: "Ring weld" },
+          { type: "image", src: "assets/welding/relco-04.jpg", caption: "Nozzle weld" },
           { type: "image", src: "assets/welding/relco-06.jpg", caption: "Long seam" },
           { type: "image", src: "assets/welding/relco-07.jpg", caption: "Sanitary piping spool" },
           { type: "image", src: "assets/welding/relco-08.jpg", caption: "Welding by mirror" },
@@ -363,6 +362,7 @@ window.SITE = {
         items: [
           { type: "image", src: "assets/welding/ims-01.jpg", caption: "Crane drum assembly" },
           { type: "image", src: "assets/welding/relco-01.jpg", caption: "Machined cable drum, circumferential weld" },
+          { type: "image", src: "assets/welding/relco-03.jpg", caption: "Cable drum, circumferential weld" },
           { type: "image", src: "assets/welding/relco-02.jpg", caption: "Checking a fillet with a weld gauge" },
           { type: "image", src: "assets/welding/ims-02.jpg", caption: "Grooved cable drum" },
           { type: "image", src: "assets/welding/ims-03.jpg", caption: "Drum assembly ready to ship" },
