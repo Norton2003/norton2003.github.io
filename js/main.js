@@ -177,9 +177,10 @@
   $("weldIntro").textContent = W.intro;
   $("skills").innerHTML = W.skills.map((s) => `<div><b>${esc(s.name)}</b><small>${esc(s.where)}</small><span>${esc(s.note)}</span></div>`).join("");
   $("weldCar").outerHTML = (W.galleries || []).map((g) => `<div class="gal"><h3>${esc(g.title)}</h3>${carousel(g.items)}</div>`).join("");
-  $("certs").innerHTML = (W.certs || []).length ? `<h3 style="width:100%;margin:28px 0 4px">Certifications</h3>` + W.certs.map((c) => c.href
-    ? `<a class="btn ghost" href="${esc(c.href)}" target="_blank" rel="noopener">${esc(c.label)} ↗</a>`
-    : `<span class="cert">${esc(c.label)}</span>`).join("") : "";
+  $("certs").innerHTML = (W.certs || []).length ? `<h3 style="width:100%;margin:28px 0 4px">Certifications &amp; credentials</h3><div class="certs">` + W.certs.map((c) => {
+    const inner = `<b>${esc(c.label)}</b>${c.detail ? `<span>${esc(c.detail)}</span>` : ""}${c.when ? `<small>${esc(c.when)}</small>` : ""}`;
+    return c.href ? `<a class="cert" href="${esc(c.href)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="cert">${inner}</div>`;
+  }).join("") + `</div>` : "";
 
   // ---------- experience ----------
   $("jobs").innerHTML = S.experience.map((j) => `
@@ -187,7 +188,9 @@
       <div class="when">${esc(j.when)}${j.where ? `<span>${esc(j.where)}</span>` : ""}</div>
       <div><h3>${esc(j.org)}</h3><div class="r">${esc(j.role)}</div><p>${esc(j.text)}</p>${(j.photos || []).length ? `<div class="jobpics">${j.photos.map((m) => media(m)).join("")}</div>` : ""}</div>
     </article>`).join("");
-  $("skillTags").innerHTML = (S.skills || []).map((s) => `<span>${esc(s)}</span>`).join("");
+  $("skillTags").innerHTML = (S.skills || []).map((s) => typeof s === "string"
+    ? `<span>${esc(s)}</span>`
+    : `<div class="sgroup"><h4>${esc(s.group)}</h4><div class="tags">${s.items.map((t) => `<span>${esc(t)}</span>`).join("")}</div></div>`).join("");
   if (S.interests) $("interests").textContent = "Off the clock: " + S.interests;
   $("edu").innerHTML = S.education.map((e) => `<div><b>${esc(e.school)}</b><span>${esc(e.what)}</span>${e.when ? `<span>${esc(e.when)}</span>` : ""}</div>`).join("");
 

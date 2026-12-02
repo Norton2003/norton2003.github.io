@@ -173,7 +173,16 @@ dialog[open]{animation:slide .28s ease-out}
 .tags span{font-size:13px;padding:4px 10px;background:var(--steel);border:1px solid var(--line);border-radius:2px}
 .dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 .db h3{margin:28px 0 10px}
-.cert{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid #3a3a3e;font-weight:500}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1px;background:#2e2e31;border:1px solid #2e2e31;width:100%}
+.cert{display:block;background:var(--shop);padding:18px 20px;border-left:3px solid #ff4d5e;color:inherit;text-decoration:none}
+.cert b{display:block;font:700 21px "Barlow Condensed",sans-serif}
+.cert span{display:block;color:#a3a3a0;font-size:15px;margin-top:2px}
+.cert small{display:block;color:#ff4d5e;font-weight:600;font-size:13px;margin-top:8px;text-transform:uppercase;letter-spacing:.04em}
+#skillTags{display:block}
+.sgroup{padding:10px 0;border-top:1px solid var(--line)}
+.sgroup:first-child{border-top:0;padding-top:0}
+.sgroup h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:0 0 6px}
+.sgroup .tags{margin:0}
 .portrait img{object-position:50% 20%}
 .gal{margin-top:34px}.gal h3{margin-bottom:12px;font-size:24px}
 .jobpics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px;max-width:520px}

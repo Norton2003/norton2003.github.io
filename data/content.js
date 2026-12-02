@@ -383,8 +383,10 @@ window.SITE = {
       }
     ],
     certs: [
-      { label: "AWS TIG, MIG & Stick certified (2021–2025)" },
-      { label: "OSHA 30-Hour & 10-Hour" }
+      { label: "AWS Certified Welder", detail: "TIG, MIG & Stick", when: "2021–2025" },
+      { label: "OSHA 30-Hour & 10-Hour", detail: "Safety training", when: "" },
+      { label: "Universal Technical Institute", detail: "Metallurgical Processes · 4.0 GPA", when: "2022" },
+      { label: "AWS D1.1 production work", detail: "Crane drums and load blocks, zero rejected welds", when: "IMS Industries" }
     ]
   },
 
@@ -408,6 +410,11 @@ window.SITE = {
     { school: "Universal Technical Institute", what: "Metallurgical Processes · 4.0 GPA", when: "Graduated September 2022" }
   ],
 
-  skills: ["SolidWorks", "FEA & CFD simulation", "MIG · TIG · Stick · sub-arc", "CNC & plasma cutting", "Oxyacetylene", "Procore & Bluebeam", "Excel · Word · PowerPoint", "Team leadership"],
+  skills: [
+    { group: "Design & analysis", items: ["SolidWorks", "ANSYS", "SimScale CFD", "FEA & CFD simulation", "Thermal analysis (NTU method)", "Drawings & motion studies", "MoTeC data logging"] },
+    { group: "Welding & fabrication", items: ["TIG · MIG · Stick · sub-arc", "Sanitary stainless", "Structural (AWS D1.1)", "Fixturing & fit-up", "Tube notching", "Carbon fiber layup", "CNC & plasma cutting", "Oxyacetylene"] },
+    { group: "Project & business", items: ["Procore & Bluebeam", "Budgeting & procurement", "Fundraising", "Technical writing", "Excel · Word · PowerPoint"] },
+    { group: "Leadership", items: ["Team leadership", "Field team lead", "Teaching new welders"] }
+  ],
   interests: "working out, rock climbing, hiking, camping and reading."
 };
