@@ -25,7 +25,7 @@ window.SITE = {
 
 
   // A one-line "what I'm working on now". Update the date when you change it.
-  now: { when: "Nov 2026", text: "Building the louvered radiator prototype for on-car testing.", project: "louver-edge" },
+  now: { when: "Dec 2026", text: "Crowdfunding closed at $2,750. Next up: machining the louver die.", project: "onward-campaign" },
 
   // Drag-to-compare in the Story section: the same car, designed and built.
   compare: {
@@ -53,6 +53,7 @@ window.SITE = {
     { when: "Summer 2026", title: "The Beck Group · FSAE Michigan", text: "Construction internship; competed at Formula SAE Michigan (EV) with Red Raider Racing." },
     { when: "Fall 2026", title: "Cooling Design Lead · The Louver Edge", text: "Took over the EV's cooling system and pitched a louvered radiator at Red Raider Startup." },
     { when: "Oct 2026", title: "Pantex Innovation Challenge", text: "Team Diamond Deterrence won the Texas Tech round, then placed 2nd at the finals." },
+    { when: "Nov 2026", title: "Onward crowdfunding campaign", text: "Raised $2,750 for the radiator prototype, #3 of 19 campaigns on Texas Tech's Onward." },
     { when: "Spring 2027", title: "ME 4331 Individual Study", text: "Prototyping and testing the louvered radiator." },
     { when: "Summer 2027", title: "L3Harris · Mechanical Design Engineer Intern", text: "Waco, Texas. Third internship." },
     { when: "Spring 2028", title: "B.S. Mechanical Engineering", text: "Expected graduation." }
@@ -65,6 +66,43 @@ window.SITE = {
   // ------------------------------------------------------------------
   projects: [
     {
+      id: "onward-campaign",
+      stat: { value: "$2,750", label: "raised from 10 supporters, #3 of 19 campaigns" },
+      lesson: "", // optional: one or two sentences on what you learned or would change
+      title: "Onward crowdfunding campaign",
+      category: "Venture",
+      status: "Complete",
+      when: "Nov 2 – Dec 2, 2026",
+      org: "Campaign Lead · Texas Tech Onward · Red Raider Racing",
+      summary: "I conceived, built and ran the crowdfunding campaign that pays for the louvered radiator prototype, then turned the result into an itemized, funded build plan.",
+      cover: "assets/projects/onward/cover.jpg",
+      problem: "The louvered radiator needed money for tooling, materials, a test rig and data acquisition, and the team's own budget was already committed to the 2027 car.",
+      role: "Campaign Lead: strategy, all content, outreach, fund disbursement and the budget.",
+      process: [
+        "Launched the campaign on Texas Tech's Onward platform, with team leadership's approval to put every dollar toward the prototype",
+        "Built all the content: page copy, banner graphics, a QR-code flyer and a five-part technical slide series",
+        "Validated the problem with industry contacts, including a design engineer at Peterbilt and Taquache Motorsports",
+        "Ran outreach through LinkedIn, Instagram, alumni and direct contacts",
+        "Coordinated disbursement and purchasing with TTU Advancement and the Engineering Dean's Office (PCard certified)",
+        "Rescoped the original $6,000 plan to the $2,750 raised: borrowed equipment, in-house fabrication and a 20% reserve across 34 line items"
+      ],
+      results: "$2,750 raised from 10 supporters: 2.75× the median Onward campaign and #3 of 19 on the platform. Supporters included Taquache Motorsports, Techstar and JRS & Associates Technical Services. The funded plan covers the radiator core ($572), test rig ($525), data acquisition ($505), safety and shipping ($330), the fin die ($245) and a $573 reserve.",
+      tools: ["Fundraising", "Marketing & content", "Budgeting", "Procurement", "Customer discovery"],
+      media: [
+        { type: "image", src: "assets/projects/onward/cover.jpg", caption: "Campaign closed: $2,750 raised" },
+        { type: "image", src: "assets/projects/onward/summary.jpg", caption: "Campaign summary" },
+        { type: "image", src: "assets/projects/onward/budget.jpg", caption: "Funded prototype budget, 34 line items" },
+        { type: "image", src: "assets/projects/onward/flyer.jpg", caption: "QR-code flyer" }
+      ],
+      docs: [
+        { label: "Campaign summary (PDF)", href: "assets/docs/Onward_Campaign_Summary.pdf" },
+        { label: "Prototype budget (PDF)", href: "assets/docs/Prototype_Budget_Overview.pdf" }
+      ],
+      links: [
+        { label: "Campaign page on Onward", href: "https://onward.ttu.edu/campaigns/red-raider-racing-innovations-in-cooling-technology" }
+      ]
+    },
+    {
       id: "louver-edge",
       stat: { value: "9 of 11", label: "Formula engineers surveyed struggle with overheating" },
       lesson: "", // optional: one or two sentences on what you learned or would change
@@ -75,18 +113,18 @@ window.SITE = {
       org: "Red Raider Startup · ME 4331 Individual Study with Dr. Jingfei Liu",
       summary: "Replacing the team's borrowed dirt bike radiator with one designed for the job: louvered fins that break up the boundary layer to pull more heat out of the same footprint.",
       cover: "assets/projects/louver-edge/cover.jpg",
-      problem: "Red Raider Racing cooled its car with an old, underperforming dirt bike radiator. Off-the-shelf cores aren't sized or shaped for a Formula car's heat loads and packaging, and every gram and square inch matters.",
+      problem: "Red Raider Racing cooled its car with an old, underperforming dirt bike radiator, and roughly 80% of a radiator's thermal resistance sits on the air side. Off-the-shelf cores aren't sized or shaped for a Formula car's heat loads and packaging, and every gram and square inch matters.",
       role: "Project lead: heat transfer calculations, CAD, CFD, the startup pitch and crowdfunding.",
       process: [
         "Built a cooling calculator to size the radiator from the heat each component generates",
         "Surveyed 11 Formula racing engineers; 9 said they struggle with overheating under load",
         "Designed louvered fin geometry in SolidWorks, driven by NTU heat transfer equations",
-        "Simulated heat transfer and airflow in SimScale CFD and compared it against standard microchannel and bio-inspired designs",
-        "Pitched it at Red Raider Startup and launched an ONWARD crowdfunding campaign (goal: $6,000) to fund the prototype",
-        "Next: build the prototype and heat-cycle test it on the car against the old radiator using MoTeC data"
+        "Simulated heat transfer and airflow in ANSYS and SimScale and compared it against standard microchannel and bio-inspired designs",
+        "Pitched it at Red Raider Startup, then raised $2,750 on Onward to fund the prototype (#3 of 19 campaigns)",
+        "Next: machine the louver die, form the fins and braze the core in-house, then test heat transfer and pressure drop against the current radiator"
       ],
-      results: "Design and simulation complete, with a manufacturing-ready CAD model. Prototype build and on-car testing follow in Spring 2027.",
-      tools: ["SolidWorks", "SimScale CFD", "NTU method", "MoTeC data", "Customer discovery"],
+      results: "Early simulations show a promising gain in heat transfer within the same 9.25 × 4.5 × 2 in core as the current radiator, using 28° louvers. Funded and moving to fabrication; testing in Spring 2027, with the goal of running it at FSAE Michigan in Summer 2027.",
+      tools: ["SolidWorks", "ANSYS", "SimScale CFD", "NTU method", "MoTeC data"],
       media: [
         { type: "youtube", src: "8iFsJ0AoWeA", caption: "The Louver Edge: Innovations in Cooling Technology" },
         { type: "image", src: "assets/projects/louver-edge/concept.jpg", caption: "Concept: air flows through angled louvers between coolant tubes" },
@@ -99,14 +137,14 @@ window.SITE = {
         { type: "image", src: "assets/projects/louver-edge/old-radiator.jpg", caption: "What it replaces: the old dirt bike radiator" },
         { type: "image", src: "assets/projects/louver-edge/temp-log.jpg", caption: "Logged coolant temperatures from the car" },
         { type: "image", src: "assets/projects/louver-edge/pitch.jpg", caption: "Red Raider Startup pitch" },
-        { type: "image", src: "assets/projects/louver-edge/flyer.jpg", caption: "ONWARD crowdfunding campaign" }
+        { type: "image", src: "assets/projects/onward/cover.jpg", caption: "Funded: $2,750 raised on Onward" }
       ],
       docs: [
         { label: "Pitch deck (PDF)", href: "assets/docs/Louver_Edge_Pitch_Deck.pdf" }
       ],
       links: [
         { label: "Watch the pitch on YouTube", href: "https://www.youtube.com/watch?v=8iFsJ0AoWeA" },
-        { label: "ONWARD crowdfunding campaign", href: "https://onward.ttu.edu/campaigns/red-raider-racing-innovations-in-cooling-technology" }
+        { label: "Onward crowdfunding campaign", href: "https://onward.ttu.edu/campaigns/red-raider-racing-innovations-in-cooling-technology" }
       ]
     },
     {
@@ -358,7 +396,7 @@ window.SITE = {
         { type: "image", src: "assets/images/beck-02.jpg", caption: "Structure going up" }
       ] },
     { org: "TechStar", role: "Engineering Intern", when: "May – Aug 2025", where: "", text: "Used laser spectroscopy to identify gas types and concentrations to ±2% across 40+ miles of pipeline." },
-    { org: "Red Raider Racing", role: "Cooling Design Lead · Lead Welder", when: "Fall 2025 – present", where: "Texas Tech", text: "Lead the cooling system of the FSAE EV and weld the team's chassis. Competed at Formula SAE Michigan (EV), Summer 2026." },
+    { org: "Red Raider Racing", role: "Cooling Design Lead · Lead Welder", when: "Fall 2025 – present", where: "Texas Tech", text: "Lead the cooling system of the FSAE EV and weld the team's chassis. Ran the Onward crowdfunding campaign that raised $2,750 for the radiator prototype. Competed at Formula SAE Michigan (EV), Summer 2026." },
     { org: "Associated General Contractors", role: "Vice President", when: "Spring 2026 – present", where: "Texas Tech chapter", text: "Led two site visits to local construction companies; competed in TEXO and DBIA design-build competitions." },
     { org: "RELCO", role: "Pharmaceutical Welder", when: "Jul 2022 – Jun 2024", where: "", text: "Led two-person field teams diagnosing and fixing mechanical issues at dairy processing plants, and worked with plant managers to cut downtime by up to 20%." },
     { org: "IMS Industries", role: "Structural Welder / Fitter", when: "Sep 2020 – Jul 2022", where: "", text: "Fabricated drums and load blocks for overhead cranes to AWS D1.1 with zero rejected welds, working from blueprints and weld maps for 50+ ton systems." }
